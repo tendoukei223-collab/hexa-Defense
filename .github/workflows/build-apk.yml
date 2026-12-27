@@ -51,5 +51,5 @@ jobs:
         with:
           name: HexaDefense-signed-apk
           path: hexa_defense_android/android/app/build/outputs/apk/debug/app-debug.apk
-qdroid/app/build/outputs/apk/debug/app-debug.apk
+
 
